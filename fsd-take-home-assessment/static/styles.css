@@ -1,0 +1,41 @@
+:root {
+  color: #172033;
+  background: #f3f5f8;
+  font-family: Inter, Segoe UI, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 1120px; margin: 0 auto; padding: 36px 24px 64px; }
+header { display: flex; align-items: end; justify-content: space-between; margin-bottom: 24px; }
+.eyebrow { color: #6b7280; font-size: 12px; font-weight: 800; letter-spacing: .12em; margin: 0 0 6px; }
+h1 { margin: 0; font-size: 34px; }
+.summary { color: #64748b; font-weight: 700; }
+.toolbar { display: flex; gap: 16px; background: white; border: 1px solid #e3e7ed; border-radius: 10px; padding: 14px; margin-bottom: 16px; }
+.toolbar label { display: flex; flex-direction: column; gap: 6px; color: #64748b; font-size: 12px; font-weight: 700; flex: 1; }
+.toolbar label:last-child { max-width: 220px; }
+input, select { height: 40px; border: 1px solid #d7dde6; border-radius: 7px; padding: 0 10px; background: white; font: inherit; }
+.meetings { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.meeting { background: white; border: 1px solid #e3e7ed; border-left: 4px solid #94a3b8; border-radius: 9px; padding: 18px; }
+.meeting.has-conflict { border-left-color: #e8a23a; }
+.meeting-header { display: flex; justify-content: space-between; gap: 12px; }
+.meeting h2 { margin: 0 0 8px; font-size: 18px; }
+.badges { display: flex; gap: 5px; flex-wrap: wrap; justify-content: end; }
+.badge { border-radius: 999px; background: #eef2f7; color: #526176; font-size: 11px; font-weight: 800; padding: 5px 8px; white-space: nowrap; }
+.badge.crm { background: #e5f0ff; color: #2768a9; }
+.badge.calendar { background: #e8f7ef; color: #287b52; }
+.badge.conflict { background: #fff1d7; color: #9a5c00; }
+.meta { display: grid; grid-template-columns: 90px 1fr; gap: 5px 10px; color: #526176; font-size: 14px; }
+.meta strong { color: #334155; }
+.conflicts { margin-top: 14px; border-top: 1px solid #edf0f4; padding-top: 12px; }
+.conflict-row { color: #805719; background: #fffaf0; border-radius: 6px; margin-top: 6px; padding: 8px; font-size: 13px; }
+.provenance { margin-top: 12px; color: #64748b; font-size: 12px; }
+details summary { cursor: pointer; color: #475569; font-weight: 700; }
+details pre { max-height: 220px; overflow: auto; background: #f8fafc; padding: 10px; white-space: pre-wrap; }
+@media (max-width: 760px) {
+  main { padding: 24px 14px 48px; }
+  header { align-items: start; }
+  .toolbar, .meetings { grid-template-columns: 1fr; flex-direction: column; }
+  .toolbar label:last-child { max-width: none; }
+  .summary { text-align: right; }
+}

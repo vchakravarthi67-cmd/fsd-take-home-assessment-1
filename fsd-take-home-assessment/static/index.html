@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Event Sync Service</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <p class="eyebrow">INTERNAL PLATFORM</p>
+          <h1>Meeting Sync</h1>
+        </div>
+        <div class="summary" id="summary">Loading meetings...</div>
+      </header>
+
+      <section class="toolbar">
+        <label>
+          Search
+          <input id="search" type="search" placeholder="Title, client, location..." />
+        </label>
+        <label>
+          Source
+          <select id="source-filter">
+            <option value="all">All sources</option>
+            <option value="both">Reconciled</option>
+            <option value="crm">CRM only</option>
+            <option value="calendar">Calendar only</option>
+          </select>
+        </label>
+      </section>
+
+      <section id="meetings" class="meetings" aria-live="polite"></section>
+    </main>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
