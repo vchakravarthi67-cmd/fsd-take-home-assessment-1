@@ -1,0 +1,13 @@
+{
+  "name": "event-sync-service",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Event reconciliation service for CRM and calendar exports",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node tests/reconcile.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
